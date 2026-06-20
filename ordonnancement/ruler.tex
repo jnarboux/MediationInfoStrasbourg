@@ -1,35 +1,86 @@
 \documentclass{article}
 
-\usepackage[a3paper, landscape, margin=.5cm]{geometry}
+\usepackage[a3paper, landscape, margin=.4cm]{geometry}
 
 \usepackage{tikz}
 
 \begin{document}
 
 \begin{tikzpicture}
-  \def\base{2cm}
+  \def\unit{2cm}
   \def\framethickness{.01cm}
   \def\rulethickness{.1cm}
-  \def\ruleheight{.8cm}
+  \def\ruleheight{2cm}
   \def\ruleticsheight{.3cm}
-  \def\ruleticksnb{19}
+  \def\ruleticksnb{18}
 
-  \draw[line width=\framethickness]
-      (0,0) rectangle (\ruleticksnb*\base+\base,\ruleheight);
-   \fill[lightgray!40]
-      (0,0) rectangle (\ruleticksnb*\base+\base,\ruleheight);
-
-
-  \foreach \i in {1,...,\ruleticksnb}
+  \foreach \originY in {0,-\unit*3.5}%,\unit*7,\unit*10.5}
   {
-    \draw[color=black,line width=\rulethickness]%
-        (\i*\base,\ruleheight-\ruleticsheight) -- (\i*\base,\ruleheight)%
-        node[anchor=north,yshift=-\ruleticsheight] {\textbf{\i0'}};
+	\fill[lightgray!40]
+	  (0,\originY) rectangle (\ruleticksnb*\unit+\unit,\originY+\unit*2.4);
+	\draw[line width=\framethickness]
+	  (0,\originY) rectangle (\ruleticksnb*\unit+\unit,\originY+\unit*2.4);
+	\draw[line width=\framethickness]
+	  (0,\originY) rectangle (\ruleticksnb*\unit+\unit,\originY+\unit*1.2);
+	\draw[line width=\framethickness]
+  	  (-\unit-10,\originY-\unit*.6) -- (\ruleticksnb*\unit+\unit,\originY-\unit*.6);
+
+	\foreach \i in {1,...,\ruleticksnb}
+	{
+	  \draw[color=black,line width=\rulethickness]%
+	    (\i*\unit,\originY) -- (\i*\unit,\originY-\ruleticsheight)%
+	    node[anchor=north] {\textbf{\i0'}};
+	  \draw[color=black,line width=\framethickness]%
+	    (\i*\unit,\originY) -- (\i*\unit,\originY+\unit*2.4);
+	}
+
+  	\draw[line width=\rulethickness]
+	  (0,\originY-\rulethickness*.5) -- coordinate (x axis mid)
+	  (\ruleticksnb*\unit+\unit,\originY-\rulethickness*.5);
+
+    \fill [lightgray]%
+	  (-\unit-10.*\framethickness,\originY+\unit*1.1) rectangle (-10.*\framethickness,\originY+\unit*.1);%
+	  \node (icon) at%
+	    (-1.0\unit-10.*\framethickness,\originY+1.15\unit)%
+	    {\includegraphics[height=1.0\unit]{icons/four.png}};%
+
+	\fill [lightgray]%
+	  (-\unit-10.*\framethickness,\originY+\unit*2.3) rectangle (-10.*\framethickness,\originY+\unit*1.3);%
+	  \node (icon) at%
+	    (-1.0\unit-10.*\framethickness,\originY+3.6\unit)%
+	    {\includegraphics[height=1.0\unit]{icons/toque.png}};%
+
   }
 
-  \draw[line width=\rulethickness]
-      (0cm,\ruleheight-.5*\rulethickness) -- coordinate (x axis mid)
-      (\ruleticksnb*\base+\base,\ruleheight-.5*\rulethickness);
-\end{tikzpicture}
+  \foreach \originY in {-\unit*7,-\unit*10.5}
+  {
+	  \fill[lightgray!40]
+		(0,\originY) rectangle (\ruleticksnb*\unit+\unit,\originY+\unit*2.4);
+	  \draw[line width=\framethickness]
+		(0,\originY) rectangle (\ruleticksnb*\unit+\unit,\originY+\unit*2.4);
+	  \draw[line width=\framethickness]
+		(0,\originY) rectangle (\ruleticksnb*\unit+\unit,\originY+\unit*1.2);
+	  \draw[line width=\framethickness]
+  	    (-\unit-10,\originY-\unit*.6) -- (\ruleticksnb*\unit+\unit,\originY-\unit*.6);
+
+	  \xdef\printi{\ruleticksnb*10}
+	  \foreach \i in {1,...,\ruleticksnb}
+	  {
+	    \pgfmathparse{\printi+10}
+	    \xdef\printi{\pgfmathresult}
+		\draw[color=black,line width=\rulethickness]%
+		  (\i*\unit,\originY) -- (\i*\unit,\originY-\ruleticsheight)%
+		  node[anchor=north] {\textbf{\pgfmathprintnumber[int detect,fixed,verbatim]{\printi}'}};
+		\draw[color=black,line width=\framethickness]%
+		  (\i*\unit,\originY) -- (\i*\unit,\originY+\unit*2.4);
+	  }
+
+	  \draw[line width=\rulethickness]
+		(0,\originY-\rulethickness*.5) -- coordinate (x axis mid)
+		(\ruleticksnb*\unit+\unit,\originY-\rulethickness*.5);
+  }
+
+
+ \end{tikzpicture}
 
 \end{document}
