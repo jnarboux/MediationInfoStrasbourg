@@ -1,0 +1,736 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="297mm"
+   height="420mm"
+   viewBox="0 0 1052.3622 1488.189"
+   id="svg5278"
+   version="1.1"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="planche-basesA3.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs5280">
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter10781">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite10783"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix10785" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(217,116,216)"
+         result="flood1"
+         id="feFlood10787" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend10789" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend10791" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix10793" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite10795" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter10797">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite10799"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix10801" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(124,116,217)"
+         result="flood1"
+         id="feFlood10803" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend10805" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend10807" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix10809" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite10811" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter10813">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite10815"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix10817" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(217,116,116)"
+         result="flood1"
+         id="feFlood10819" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend10821" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend10823" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix10825" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite10827" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter10829">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite10831"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix10833" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(116,217,129)"
+         result="flood1"
+         id="feFlood10835" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend10837" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend10839" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix10841" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite10843" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Color Shift"
+       id="filter12590">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite12592"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix12594" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(175,53,48)"
+         result="flood1"
+         id="feFlood12596" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend12598" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend12600" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix12602" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="fbSourceGraphic"
+         id="feComposite12604" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix5560" />
+      <feColorMatrix
+         id="feColorMatrix5562"
+         type="hueRotate"
+         values="292"
+         result="color1"
+         in="fbSourceGraphic" />
+      <feColorMatrix
+         id="feColorMatrix5564"
+         type="saturate"
+         values="0.6"
+         result="color2" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter12622">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite12624"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix12626" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(48,175,69)"
+         result="flood1"
+         id="feFlood12628" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend12630" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend12632" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix12634" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite12636" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter12638">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite12640"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix12642" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(55,48,175)"
+         result="flood1"
+         id="feFlood12644" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend12646" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend12648" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix12650" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite12652" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Color Shift"
+       id="filter12892">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite12894"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix12896" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(24,11,223)"
+         result="flood1"
+         id="feFlood12898" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="lighten"
+         result="blend1"
+         id="feBlend12900" />
+      <feBlend
+         in2="blend1"
+         mode="multiply"
+         result="blend2"
+         id="feBlend12902" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix12904" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="fbSourceGraphic"
+         id="feComposite12906" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix5518" />
+      <feColorMatrix
+         id="feColorMatrix5520"
+         type="hueRotate"
+         values="292"
+         result="color1"
+         in="fbSourceGraphic" />
+      <feColorMatrix
+         id="feColorMatrix5522"
+         type="saturate"
+         values="0.6"
+         result="color2" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Color Shift"
+       id="filter5602">
+      <feColorMatrix
+         type="hueRotate"
+         values="292"
+         result="color1"
+         id="feColorMatrix5604" />
+      <feColorMatrix
+         type="saturate"
+         values="0.6"
+         result="fbSourceGraphic"
+         id="feColorMatrix5606" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix7120" />
+      <feColorMatrix
+         id="feColorMatrix7122"
+         type="hueRotate"
+         values="292"
+         result="color1"
+         in="fbSourceGraphic" />
+      <feColorMatrix
+         id="feColorMatrix7124"
+         type="saturate"
+         values="0.6"
+         result="color2" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.51955549"
+     inkscape:cx="327.20278"
+     inkscape:cy="979.68361"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="2560"
+     inkscape:window-height="1371"
+     inkscape:window-x="0"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <metadata
+     id="metadata5283">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g5477"
+       transform="matrix(1.4171821,0,0,1.4171821,-123.32154,-1036.6052)"
+       style="fill:#f29102;fill-opacity:1">
+      <rect
+         ry="0"
+         rx="0"
+         y="748.66345"
+         x="108.43883"
+         height="193.993"
+         width="699.73376"
+         id="rect4675"
+         style="fill:#f29102;fill-opacity:1;stroke:none;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:1, 1;stroke-dashoffset:0;stroke-opacity:1" />
+    </g>
+    <rect
+       ry="0"
+       rx="0"
+       y="314.66885"
+       x="30.356033"
+       height="274.9234"
+       width="991.65015"
+       id="rect4675-9"
+       style="fill:#f20202;fill-opacity:1;stroke:none;stroke-width:1.41718;stroke-miterlimit:4;stroke-dasharray:1.41718, 1.41718;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       ry="0"
+       rx="0"
+       y="604.95044"
+       x="30.356033"
+       height="274.9234"
+       width="991.65015"
+       id="rect4675-1"
+       style="fill:#1e02f2;fill-opacity:1;stroke:none;stroke-width:1.41718;stroke-miterlimit:4;stroke-dasharray:1.41718, 1.41718;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       ry="0"
+       rx="0"
+       y="895.23206"
+       x="30.356033"
+       height="274.9234"
+       width="991.65015"
+       id="rect4675-2"
+       style="fill:#02f21e;fill-opacity:1;stroke:none;stroke-width:1.41718;stroke-miterlimit:4;stroke-dasharray:1.41718, 1.41718;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       ry="0"
+       rx="0"
+       y="1185.5137"
+       x="30.356033"
+       height="274.9234"
+       width="991.65015"
+       id="rect4675-7"
+       style="fill:#ab02f2;fill-opacity:1;stroke:none;stroke-width:1.41718;stroke-miterlimit:4;stroke-dasharray:1.41718, 1.41718;stroke-dashoffset:0;stroke-opacity:1" />
+    <g
+       id="g5659"
+       transform="matrix(6.4756979,0,0,6.4756979,3515.5696,368.41117)">
+      <ellipse
+         cx="-497.60983"
+         cy="-31.898064"
+         id="circle127-9"
+         style="fill:#ffe76d;stroke-width:1.41718"
+         rx="16.457603"
+         ry="16.659313" />
+      <ellipse
+         cx="-497.60983"
+         cy="-31.898064"
+         id="circle129-3"
+         style="fill:#68464a;stroke-width:1.41718"
+         rx="13.791055"
+         ry="13.960082" />
+    </g>
+    <g
+       id="g5724"
+       transform="matrix(6.4756979,0,0,6.4756979,1397.424,463.81545)">
+      <ellipse
+         ry="16.659313"
+         rx="16.457603"
+         style="fill:#ff6d6d;fill-opacity:1;stroke-width:1.41718"
+         id="ellipse12237-6"
+         cy="-1.8044232"
+         cx="-170.51836" />
+      <ellipse
+         ry="13.960082"
+         rx="13.791055"
+         style="fill:#68464a;stroke-width:1.41718"
+         id="ellipse12239-0"
+         cy="-1.8044232"
+         cx="-170.51836" />
+    </g>
+    <g
+       id="g5789"
+       transform="matrix(6.4756979,0,0,6.4756979,3065.2639,186.75974)">
+      <ellipse
+         cx="-428.07205"
+         cy="85.805794"
+         id="ellipse12277-6"
+         style="fill:#7d6dff;fill-opacity:1;stroke-width:1.41718"
+         rx="16.457603"
+         ry="16.659313" />
+      <ellipse
+         cx="-428.07205"
+         cy="85.805794"
+         id="ellipse12279-2"
+         style="fill:#68464a;stroke-width:1.41718"
+         rx="13.791055"
+         ry="13.960082" />
+    </g>
+    <g
+       id="g5854"
+       transform="matrix(6.4756979,0,0,6.4756979,805.47296,-5325.2918)">
+      <ellipse
+         ry="16.659313"
+         rx="16.457603"
+         style="fill:#6dff7e;fill-opacity:1;stroke-width:1.41718"
+         id="ellipse12303-6"
+         cy="981.82245"
+         cx="-79.107201" />
+      <ellipse
+         ry="13.960082"
+         rx="13.791055"
+         style="fill:#68464a;stroke-width:1.41718"
+         id="ellipse12305-1"
+         cy="981.82245"
+         cx="-79.107201" />
+    </g>
+    <g
+       id="g5891"
+       transform="matrix(6.4756979,0,0,6.4756979,690.48604,-7417.3489)">
+      <ellipse
+         cx="-61.350517"
+         cy="1349.7115"
+         id="ellipse12329-8"
+         style="fill:#d46dff;fill-opacity:1;stroke-width:1.41718"
+         rx="16.457603"
+         ry="16.659313" />
+      <ellipse
+         cx="-61.350517"
+         cy="1349.7115"
+         id="ellipse12331-7"
+         style="fill:#68464a;stroke-width:1.41718"
+         rx="13.791055"
+         ry="13.960082" />
+    </g>
+    <g
+       id="g5659-2"
+       transform="matrix(6.4756979,0,0,6.4756979,3981.5345,368.41115)">
+      <ellipse
+         cx="-497.60983"
+         cy="-31.898064"
+         id="circle127-9-3"
+         style="fill:#ffe76d;stroke-width:1.41718"
+         rx="16.457603"
+         ry="16.659313" />
+      <ellipse
+         cx="-497.60983"
+         cy="-31.898064"
+         id="circle129-3-7"
+         style="fill:#68464a;stroke-width:1.41718"
+         rx="13.791055"
+         ry="13.960082" />
+    </g>
+    <g
+       id="g5724-5"
+       transform="matrix(6.4756979,0,0,6.4756979,1863.389,463.81543)">
+      <ellipse
+         ry="16.659313"
+         rx="16.457603"
+         style="fill:#ff6d6d;fill-opacity:1;stroke-width:1.41718"
+         id="ellipse12237-6-9"
+         cy="-1.8044232"
+         cx="-170.51836" />
+      <ellipse
+         ry="13.960082"
+         rx="13.791055"
+         style="fill:#68464a;stroke-width:1.41718"
+         id="ellipse12239-0-2"
+         cy="-1.8044232"
+         cx="-170.51836" />
+    </g>
+    <g
+       id="g5789-2"
+       transform="matrix(6.4756979,0,0,6.4756979,3531.2289,186.75972)">
+      <ellipse
+         cx="-428.07205"
+         cy="85.805794"
+         id="ellipse12277-6-8"
+         style="fill:#7d6dff;fill-opacity:1;stroke-width:1.41718"
+         rx="16.457603"
+         ry="16.659313" />
+      <ellipse
+         cx="-428.07205"
+         cy="85.805794"
+         id="ellipse12279-2-9"
+         style="fill:#68464a;stroke-width:1.41718"
+         rx="13.791055"
+         ry="13.960082" />
+    </g>
+    <g
+       id="g5854-7"
+       transform="matrix(6.4756979,0,0,6.4756979,1271.4379,-5325.2918)">
+      <ellipse
+         ry="16.659313"
+         rx="16.457603"
+         style="fill:#6dff7e;fill-opacity:1;stroke-width:1.41718"
+         id="ellipse12303-6-3"
+         cy="981.82245"
+         cx="-79.107201" />
+      <ellipse
+         ry="13.960082"
+         rx="13.791055"
+         style="fill:#68464a;stroke-width:1.41718"
+         id="ellipse12305-1-6"
+         cy="981.82245"
+         cx="-79.107201" />
+    </g>
+    <g
+       id="g5891-1"
+       transform="matrix(6.4756979,0,0,6.4756979,1156.451,-7417.3489)">
+      <ellipse
+         cx="-61.350517"
+         cy="1349.7115"
+         id="ellipse12329-8-2"
+         style="fill:#d46dff;fill-opacity:1;stroke-width:1.41718"
+         rx="16.457603"
+         ry="16.659313" />
+      <ellipse
+         cx="-61.350517"
+         cy="1349.7115"
+         id="ellipse12331-7-9"
+         style="fill:#68464a;stroke-width:1.41718"
+         rx="13.791055"
+         ry="13.960082" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1685 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 744.09448 1052.3622"
+   id="svg5278"
+   version="1.1"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="materiel_eleves.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs5280">
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter10781">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite10783"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix10785" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(217,116,216)"
+         result="flood1"
+         id="feFlood10787" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend10789" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend10791" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix10793" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite10795" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter10797">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite10799"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix10801" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(124,116,217)"
+         result="flood1"
+         id="feFlood10803" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend10805" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend10807" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix10809" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite10811" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter10813">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite10815"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix10817" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(217,116,116)"
+         result="flood1"
+         id="feFlood10819" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend10821" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend10823" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix10825" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite10827" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter10829">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite10831"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix10833" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(116,217,129)"
+         result="flood1"
+         id="feFlood10835" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend10837" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend10839" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix10841" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite10843" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Color Shift"
+       id="filter12590">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite12592"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix12594" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(175,53,48)"
+         result="flood1"
+         id="feFlood12596" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend12598" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend12600" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix12602" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="fbSourceGraphic"
+         id="feComposite12604" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix5560" />
+      <feColorMatrix
+         id="feColorMatrix5562"
+         type="hueRotate"
+         values="292"
+         result="color1"
+         in="fbSourceGraphic" />
+      <feColorMatrix
+         id="feColorMatrix5564"
+         type="saturate"
+         values="0.6"
+         result="color2" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter12622">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite12624"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix12626" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(48,175,69)"
+         result="flood1"
+         id="feFlood12628" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend12630" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend12632" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix12634" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite12636" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Colorize"
+       id="filter12638">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite12640"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix12642" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(55,48,175)"
+         result="flood1"
+         id="feFlood12644" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="multiply"
+         result="blend1"
+         id="feBlend12646" />
+      <feBlend
+         in2="blend1"
+         mode="screen"
+         result="blend2"
+         id="feBlend12648" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix12650" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite2"
+         id="feComposite12652" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Color Shift"
+       id="filter12892">
+      <feComposite
+         in2="SourceGraphic"
+         operator="arithmetic"
+         k1="0"
+         k2="1"
+         result="composite1"
+         id="feComposite12894"
+         k3="0"
+         k4="0" />
+      <feColorMatrix
+         in="composite1"
+         values="1"
+         type="saturate"
+         result="colormatrix1"
+         id="feColorMatrix12896" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(24,11,223)"
+         result="flood1"
+         id="feFlood12898" />
+      <feBlend
+         in="flood1"
+         in2="colormatrix1"
+         mode="lighten"
+         result="blend1"
+         id="feBlend12900" />
+      <feBlend
+         in2="blend1"
+         mode="multiply"
+         result="blend2"
+         id="feBlend12902" />
+      <feColorMatrix
+         in="blend2"
+         values="1"
+         type="saturate"
+         result="colormatrix2"
+         id="feColorMatrix12904" />
+      <feComposite
+         in="colormatrix2"
+         in2="SourceGraphic"
+         operator="in"
+         result="fbSourceGraphic"
+         id="feComposite12906" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix5518" />
+      <feColorMatrix
+         id="feColorMatrix5520"
+         type="hueRotate"
+         values="292"
+         result="color1"
+         in="fbSourceGraphic" />
+      <feColorMatrix
+         id="feColorMatrix5522"
+         type="saturate"
+         values="0.6"
+         result="color2" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Color Shift"
+       id="filter5602">
+      <feColorMatrix
+         type="hueRotate"
+         values="292"
+         result="color1"
+         id="feColorMatrix5604" />
+      <feColorMatrix
+         type="saturate"
+         values="0.6"
+         result="fbSourceGraphic"
+         id="feColorMatrix5606" />
+      <feColorMatrix
+         result="fbSourceGraphicAlpha"
+         in="fbSourceGraphic"
+         values="0 0 0 -1 0 0 0 0 -1 0 0 0 0 -1 0 0 0 0 1 0"
+         id="feColorMatrix7120" />
+      <feColorMatrix
+         id="feColorMatrix7122"
+         type="hueRotate"
+         values="292"
+         result="color1"
+         in="fbSourceGraphic" />
+      <feColorMatrix
+         id="feColorMatrix7124"
+         type="saturate"
+         values="0.6"
+         result="color2" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.64867471"
+     inkscape:cx="336.06983"
+     inkscape:cy="494.85512"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1131"
+     inkscape:window-x="0"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <metadata
+     id="metadata5283">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g7957"
+       transform="translate(0,-1.155856)">
+      <g
+         id="g7731">
+        <g
+           id="g4667"
+           transform="translate(-20.597657,11.25)">
+          <g
+             id="g5477"
+             transform="matrix(0.59936828,0,0,0.59936828,-3.068348,-399.07256)"
+             style="fill:none;fill-opacity:1;stroke:#f29102;stroke-width:12.5132;stroke-dasharray:none;stroke-opacity:1">
+            <rect
+               ry="0"
+               rx="0"
+               y="748.66345"
+               x="108.43883"
+               height="193.993"
+               width="699.73376"
+               id="rect4675"
+               style="fill:none;fill-opacity:1;stroke:#f29102;stroke-width:12.5132;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          </g>
+          <g
+             id="g5659"
+             transform="matrix(2.7387644,0,0,2.7387644,1535.9264,195.15045)">
+            <ellipse
+               cx="-497.60983"
+               cy="-31.898064"
+               id="circle127-9"
+               style="fill:#ffe76d;stroke-width:1.41718"
+               rx="16.457603"
+               ry="16.659313" />
+            <ellipse
+               cx="-497.60983"
+               cy="-31.898064"
+               id="circle129-3"
+               style="fill:#f29102;fill-opacity:1;stroke-width:1.41718"
+               rx="13.791055"
+               ry="13.960082" />
+          </g>
+          <g
+             id="g5659-2"
+             transform="matrix(2.7387644,0,0,2.7387644,1732.9968,195.15044)">
+            <ellipse
+               cx="-497.60983"
+               cy="-31.898064"
+               id="circle127-9-3"
+               style="fill:#ffe76d;stroke-width:1.41718"
+               rx="16.457603"
+               ry="16.659313" />
+            <ellipse
+               cx="-497.60983"
+               cy="-31.898064"
+               id="circle129-3-7"
+               style="fill:#f29102;fill-opacity:1;stroke-width:1.41718"
+               rx="13.791055"
+               ry="13.960082" />
+          </g>
+        </g>
+        <g
+           id="g5766"
+           transform="translate(-4.9514063,11.25)">
+          <g
+             id="g5659-20-7-8-0"
+             transform="matrix(2.7387644,0,0,2.7387644,1956.9394,185.6342)"
+             style="fill:none;fill-opacity:1">
+            <ellipse
+               cx="-516.30994"
+               cy="-28.423405"
+               id="circle127-9-2-5-9-6"
+               style="fill:none;fill-opacity:1;stroke:#f29102;stroke-width:1.41718;stroke-opacity:1"
+               rx="16.457603"
+               ry="16.659313" />
+          </g>
+          <g
+             id="g3105"
+             transform="matrix(0.41816356,0,0,0.41816356,460.60384,42.548004)">
+            <g
+               transform="matrix(1.4171821,0,0,1.4171821,53.167768,-431.37737)"
+               id="g12422">
+              <polygon
+                 style="fill:#402b2d"
+                 id="polygon101"
+                 points="960.5,532.7 960.7,532.7 969.1,505.6 889.6,505.6 898,532.7 898,547 919.9,547 919.9,532.7 938.7,532.7 938.7,547 960.5,547 "
+                 transform="matrix(0.29399764,0,0,0.29760098,-171.89351,315.21666)" />
+              <path
+                 style="fill:#f29102"
+                 inkscape:connector-curvature="0"
+                 id="path103"
+                 d="m 101.3185,373.27861 c 0,0 -26.988986,27.23049 -11.64231,92.40511 h 11.64231 11.6717 c 15.31728,-65.20438 -11.6717,-92.40511 -11.6717,-92.40511 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path105"
+                 d="m 107.19845,381.70072 c -3.17517,-5.7437 -5.85055,-8.42211 -5.85055,-8.42211 0,0 -2.675382,2.70817 -5.850556,8.42211 z" />
+              <g
+                 id="g107"
+                 transform="matrix(0.29399764,0,0,0.29760098,-171.89351,315.21666)">
+                <g
+                   id="g109">
+                  <polygon
+                     style="fill:#ffe76d"
+                     id="polygon111"
+                     points="808.5,454.5 890.9,454.5 890.9,420.2 808.5,441.6 " />
+                  <path
+                     style="fill:#f29102"
+                     inkscape:connector-curvature="0"
+                     id="path113"
+                     d="m 800.8,343.1 c 0,0 -21.6,50.7 -9.3,172 h 9.3 9.3 c 12.3,-121.3 -9.3,-172 -9.3,-172 z" />
+                  <path
+                     style="fill:#68464a"
+                     inkscape:connector-curvature="0"
+                     id="path115"
+                     d="m 800.8,343.1 c 0,0 -2.6,6.2 -5.5,19.4 h 11.1 c -3,-13.2 -5.6,-19.4 -5.6,-19.4 z" />
+                </g>
+                <g
+                   id="g117">
+                  <polygon
+                     style="fill:#ffe76d"
+                     id="polygon119"
+                     points="1050.2,454.5 967.8,454.5 967.8,420.2 1050.2,441.6 " />
+                  <path
+                     style="fill:#f29102"
+                     inkscape:connector-curvature="0"
+                     id="path121"
+                     d="m 1057.9,343.1 c 0,0 21.6,50.7 9.3,172 h -9.3 -9.3 c -12.3,-121.3 9.3,-172 9.3,-172 z" />
+                  <path
+                     style="fill:#68464a"
+                     inkscape:connector-curvature="0"
+                     id="path123"
+                     d="m 1057.9,343.1 c 0,0 2.6,6.2 5.5,19.4 h -11.1 c 3,-13.2 5.6,-19.4 5.6,-19.4 z" />
+                </g>
+              </g>
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path125"
+                 d="m 116.19478,464.64211 c 0,1.04161 -0.7056,1.90465 -1.55819,1.90465 H 88.000404 c -0.852593,0 -1.558188,-0.86304 -1.558188,-1.90465 v -3.03553 c 0,-1.0416 0.705595,-1.90464 1.558188,-1.90464 h 26.636186 c 0.85259,0 1.55819,0.86304 1.55819,1.90464 z" />
+              <ellipse
+                 cx="101.3185"
+                 cy="410.35971"
+                 id="circle127"
+                 style="fill:#ffe76d"
+                 rx="11.612906"
+                 ry="11.755239" />
+              <ellipse
+                 cx="101.3185"
+                 cy="410.35971"
+                 id="circle129"
+                 style="fill:#68464a"
+                 rx="9.7313213"
+                 ry="9.8505917" />
+              <path
+                 d="m 104.78767,354.47023 c 0,-1.93441 -1.55819,-3.51169 -3.46917,-3.51169 -1.910988,0 -3.469175,1.57728 -3.469175,3.51169 0,1.42848 0.852593,2.64865 2.057983,3.18433 v 21.48679 h 2.822382 v -21.48679 c 1.23479,-0.53568 2.05798,-1.75585 2.05798,-3.18433 z"
+                 id="path131"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+            </g>
+          </g>
+        </g>
+        <g
+           id="g5766-5"
+           transform="translate(116.70433,11.25)">
+          <g
+             id="g5659-20-7-8-0-4"
+             transform="matrix(2.7387644,0,0,2.7387644,1956.9394,185.6342)"
+             style="fill:none;fill-opacity:1">
+            <ellipse
+               cx="-516.30994"
+               cy="-28.423405"
+               id="circle127-9-2-5-9-6-7"
+               style="fill:none;fill-opacity:1;stroke:#f29102;stroke-width:1.41718;stroke-opacity:1"
+               rx="16.457603"
+               ry="16.659313" />
+          </g>
+          <g
+             id="g3105-6"
+             transform="matrix(0.41816356,0,0,0.41816356,460.60384,42.548004)">
+            <g
+               transform="matrix(1.4171821,0,0,1.4171821,53.167768,-431.37737)"
+               id="g12422-5">
+              <polygon
+                 style="fill:#402b2d"
+                 id="polygon101-6"
+                 points="938.7,532.7 938.7,547 960.5,547 960.5,532.7 960.7,532.7 969.1,505.6 889.6,505.6 898,532.7 898,547 919.9,547 919.9,532.7 "
+                 transform="matrix(0.29399764,0,0,0.29760098,-171.89351,315.21666)" />
+              <path
+                 style="fill:#f29102"
+                 inkscape:connector-curvature="0"
+                 id="path103-9"
+                 d="m 101.3185,373.27861 c 0,0 -26.988986,27.23049 -11.64231,92.40511 h 11.64231 11.6717 c 15.31728,-65.20438 -11.6717,-92.40511 -11.6717,-92.40511 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path105-3"
+                 d="m 107.19845,381.70072 c -3.17517,-5.7437 -5.85055,-8.42211 -5.85055,-8.42211 0,0 -2.675382,2.70817 -5.850556,8.42211 z" />
+              <g
+                 id="g107-7"
+                 transform="matrix(0.29399764,0,0,0.29760098,-171.89351,315.21666)">
+                <g
+                   id="g109-4">
+                  <polygon
+                     style="fill:#ffe76d"
+                     id="polygon111-5"
+                     points="808.5,454.5 890.9,454.5 890.9,420.2 808.5,441.6 " />
+                  <path
+                     style="fill:#f29102"
+                     inkscape:connector-curvature="0"
+                     id="path113-2"
+                     d="m 800.8,343.1 c 0,0 -21.6,50.7 -9.3,172 h 9.3 9.3 c 12.3,-121.3 -9.3,-172 -9.3,-172 z" />
+                  <path
+                     style="fill:#68464a"
+                     inkscape:connector-curvature="0"
+                     id="path115-5"
+                     d="m 800.8,343.1 c 0,0 -2.6,6.2 -5.5,19.4 h 11.1 c -3,-13.2 -5.6,-19.4 -5.6,-19.4 z" />
+                </g>
+                <g
+                   id="g117-4">
+                  <polygon
+                     style="fill:#ffe76d"
+                     id="polygon119-7"
+                     points="1050.2,454.5 967.8,454.5 967.8,420.2 1050.2,441.6 " />
+                  <path
+                     style="fill:#f29102"
+                     inkscape:connector-curvature="0"
+                     id="path121-4"
+                     d="m 1057.9,343.1 c 0,0 21.6,50.7 9.3,172 h -9.3 -9.3 c -12.3,-121.3 9.3,-172 9.3,-172 z" />
+                  <path
+                     style="fill:#68464a"
+                     inkscape:connector-curvature="0"
+                     id="path123-4"
+                     d="m 1057.9,343.1 c 0,0 2.6,6.2 5.5,19.4 h -11.1 c 3,-13.2 5.6,-19.4 5.6,-19.4 z" />
+                </g>
+              </g>
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path125-3"
+                 d="m 116.19478,464.64211 c 0,1.04161 -0.7056,1.90465 -1.55819,1.90465 H 88.000404 c -0.852593,0 -1.558188,-0.86304 -1.558188,-1.90465 v -3.03553 c 0,-1.0416 0.705595,-1.90464 1.558188,-1.90464 h 26.636186 c 0.85259,0 1.55819,0.86304 1.55819,1.90464 z" />
+              <ellipse
+                 cx="101.3185"
+                 cy="410.35971"
+                 id="circle127-0"
+                 style="fill:#ffe76d"
+                 rx="11.612906"
+                 ry="11.755239" />
+              <ellipse
+                 cx="101.3185"
+                 cy="410.35971"
+                 id="circle129-7"
+                 style="fill:#68464a"
+                 rx="9.7313213"
+                 ry="9.8505917" />
+              <path
+                 d="m 104.78767,354.47023 c 0,-1.93441 -1.55819,-3.51169 -3.46917,-3.51169 -1.910988,0 -3.469175,1.57728 -3.469175,3.51169 0,1.42848 0.852593,2.64865 2.057983,3.18433 v 21.48679 h 2.822382 v -21.48679 c 1.23479,-0.53568 2.05798,-1.75585 2.05798,-3.18433 z"
+                 id="path131-8"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+            </g>
+          </g>
+        </g>
+      </g>
+      <g
+         id="g7678"
+         transform="translate(0,72.187507)">
+        <g
+           id="g1533"
+           transform="translate(-35.796994,-442.7212)">
+          <rect
+             ry="0"
+             rx="0"
+             y="635.58514"
+             x="77.125786"
+             height="116.27325"
+             width="419.39819"
+             id="rect4675-9"
+             style="fill:none;fill-opacity:1;stroke:#f20202;stroke-width:7.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <g
+             id="g5724"
+             transform="matrix(2.7387644,0,0,2.7387644,655.29933,698.66361)">
+            <ellipse
+               ry="16.659313"
+               rx="16.457603"
+               style="fill:#ff6d6d;fill-opacity:1;stroke-width:1.41718"
+               id="ellipse12237-6-3"
+               cy="-1.8044232"
+               cx="-170.51836" />
+            <ellipse
+               ry="13.960082"
+               rx="13.791055"
+               style="fill:#f20202;fill-opacity:1;stroke-width:1.41718"
+               id="ellipse12239-0"
+               cy="-1.8044232"
+               cx="-170.51836" />
+          </g>
+          <g
+             id="g5724-5"
+             transform="matrix(2.7387644,0,0,2.7387644,852.36968,698.66361)">
+            <ellipse
+               ry="16.659313"
+               rx="16.457603"
+               style="fill:#ff6d6d;fill-opacity:1;stroke-width:1.41718"
+               id="ellipse12237-6-9"
+               cy="-1.8044232"
+               cx="-170.51836" />
+            <ellipse
+               ry="13.960082"
+               rx="13.791055"
+               style="fill:#f20202;fill-opacity:1;stroke-width:1.41718"
+               id="ellipse12239-0-2"
+               cy="-1.8044232"
+               cx="-170.51836" />
+          </g>
+        </g>
+        <g
+           id="g5784"
+           transform="translate(-4.9514063,11.25)">
+          <ellipse
+             cx="544.07001"
+             cy="239.75056"
+             id="circle127-9-2-5-9-2"
+             style="fill:none;fill-opacity:1;stroke:#f20202;stroke-width:3.88132;stroke-opacity:1"
+             rx="45.073498"
+             ry="45.625935" />
+          <g
+             id="g3034-4"
+             transform="matrix(0.41816356,0,0,0.41816356,388.82222,247.48466)">
+            <g
+               transform="matrix(1.4171821,0,0,1.4171821,45.84388,-607.32266)"
+               id="g12392-3">
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,-43.604136,316.22681)"
+                 points="889.6,505.6 898,532.7 898,547 919.9,547 919.9,532.7 938.7,532.7 938.7,547 960.5,547 960.5,532.7 960.7,532.7 969.1,505.6 "
+                 id="polygon12211-1"
+                 style="fill:#402b2d" />
+              <path
+                 d="m 229.60787,374.28876 c 0,0 -26.98898,27.23049 -11.64231,92.40511 h 11.64231 11.6717 c 15.31728,-65.20438 -11.6717,-92.40511 -11.6717,-92.40511 z"
+                 id="path12213-4"
+                 inkscape:connector-curvature="0"
+                 style="fill:#f20202;fill-opacity:1" />
+              <path
+                 d="m 235.48782,382.71087 c -3.17517,-5.7437 -5.85055,-8.42211 -5.85055,-8.42211 0,0 -2.67538,2.70817 -5.85055,8.42211 z"
+                 id="path12215-9"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <polygon
+                 points="890.9,420.2 808.5,441.6 808.5,454.5 890.9,454.5 "
+                 id="polygon12221-2"
+                 style="fill:#ff6d6d;fill-opacity:1"
+                 transform="matrix(0.29399764,0,0,0.29760098,-43.604136,316.22681)" />
+              <path
+                 d="m 191.82917,418.33371 c 0,0 -6.35034,15.08837 -2.73417,51.18736 h 2.73417 2.73418 c 3.61617,-36.09899 -2.73418,-51.18736 -2.73418,-51.18736 z"
+                 id="path12223-0"
+                 inkscape:connector-curvature="0"
+                 style="fill:#f20202;fill-opacity:1" />
+              <path
+                 d="m 191.82917,418.33371 c 0,0 -0.76439,1.84512 -1.61698,5.77346 h 3.26337 c -0.88199,-3.92834 -1.64639,-5.77346 -1.64639,-5.77346 z"
+                 id="path12225-6"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <polygon
+                 points="967.8,420.2 1050.2,441.6 1050.2,454.5 967.8,454.5 "
+                 id="polygon12229-8"
+                 style="fill:#ff6d6d;fill-opacity:1"
+                 transform="matrix(0.29399764,0,0,0.29760098,-43.604136,316.22681)" />
+              <path
+                 d="m 267.41597,418.33371 c 0,0 6.35035,15.08837 2.73418,51.18736 h -2.73418 -2.73418 c -3.61617,-36.09899 2.73418,-51.18736 2.73418,-51.18736 z"
+                 id="path12231-9"
+                 inkscape:connector-curvature="0"
+                 style="fill:#f20202;fill-opacity:1" />
+              <path
+                 d="m 267.41597,418.33371 c 0,0 0.76439,1.84512 1.61698,5.77346 h -3.26337 c 0.88199,-3.92834 1.64639,-5.77346 1.64639,-5.77346 z"
+                 id="path12233-2"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <path
+                 d="m 244.48415,465.65226 c 0,1.04161 -0.7056,1.90465 -1.55819,1.90465 h -26.63618 c -0.8526,0 -1.55819,-0.86304 -1.55819,-1.90465 v -3.03553 c 0,-1.0416 0.70559,-1.90464 1.55819,-1.90464 h 26.63618 c 0.85259,0 1.55819,0.86304 1.55819,1.90464 z"
+                 id="path12235-6"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <ellipse
+                 ry="11.755239"
+                 rx="11.612906"
+                 style="fill:#ff6d6d;fill-opacity:1"
+                 id="ellipse12237-6"
+                 cy="411.36987"
+                 cx="229.60786" />
+              <ellipse
+                 ry="9.8505917"
+                 rx="9.7313213"
+                 style="fill:#68464a"
+                 id="ellipse12239-4"
+                 cy="411.36987"
+                 cx="229.60786" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12241-9"
+                 d="m 233.07704,355.48038 c 0,-1.93441 -1.55819,-3.51169 -3.46917,-3.51169 -1.91098,0 -3.46917,1.57728 -3.46917,3.51169 0,1.42848 0.85259,2.64865 2.05798,3.18433 v 21.48679 h 2.82238 v -21.48679 c 1.23479,-0.53568 2.05798,-1.75585 2.05798,-3.18433 z" />
+            </g>
+          </g>
+        </g>
+        <g
+           id="g5784-6"
+           transform="translate(116.70433,11.25)">
+          <ellipse
+             cx="544.07001"
+             cy="239.75056"
+             id="circle127-9-2-5-9-2-8"
+             style="fill:none;fill-opacity:1;stroke:#f20202;stroke-width:3.88132;stroke-opacity:1"
+             rx="45.073498"
+             ry="45.625935" />
+          <g
+             id="g3034-4-8"
+             transform="matrix(0.41816356,0,0,0.41816356,388.82222,247.48466)">
+            <g
+               transform="matrix(1.4171821,0,0,1.4171821,45.84388,-607.32266)"
+               id="g12392-3-4">
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,-43.604136,316.22681)"
+                 points="960.5,532.7 960.7,532.7 969.1,505.6 889.6,505.6 898,532.7 898,547 919.9,547 919.9,532.7 938.7,532.7 938.7,547 960.5,547 "
+                 id="polygon12211-1-3"
+                 style="fill:#402b2d" />
+              <path
+                 d="m 229.60787,374.28876 c 0,0 -26.98898,27.23049 -11.64231,92.40511 h 11.64231 11.6717 c 15.31728,-65.20438 -11.6717,-92.40511 -11.6717,-92.40511 z"
+                 id="path12213-4-1"
+                 inkscape:connector-curvature="0"
+                 style="fill:#f20202;fill-opacity:1" />
+              <path
+                 d="m 235.48782,382.71087 c -3.17517,-5.7437 -5.85055,-8.42211 -5.85055,-8.42211 0,0 -2.67538,2.70817 -5.85055,8.42211 z"
+                 id="path12215-9-4"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <polygon
+                 points="890.9,420.2 808.5,441.6 808.5,454.5 890.9,454.5 "
+                 id="polygon12221-2-9"
+                 style="fill:#ff6d6d;fill-opacity:1"
+                 transform="matrix(0.29399764,0,0,0.29760098,-43.604136,316.22681)" />
+              <path
+                 d="m 191.82917,418.33371 c 0,0 -6.35034,15.08837 -2.73417,51.18736 h 2.73417 2.73418 c 3.61617,-36.09899 -2.73418,-51.18736 -2.73418,-51.18736 z"
+                 id="path12223-0-2"
+                 inkscape:connector-curvature="0"
+                 style="fill:#f20202;fill-opacity:1" />
+              <path
+                 d="m 191.82917,418.33371 c 0,0 -0.76439,1.84512 -1.61698,5.77346 h 3.26337 c -0.88199,-3.92834 -1.64639,-5.77346 -1.64639,-5.77346 z"
+                 id="path12225-6-0"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <polygon
+                 points="967.8,420.2 1050.2,441.6 1050.2,454.5 967.8,454.5 "
+                 id="polygon12229-8-6"
+                 style="fill:#ff6d6d;fill-opacity:1"
+                 transform="matrix(0.29399764,0,0,0.29760098,-43.604136,316.22681)" />
+              <path
+                 d="m 267.41597,418.33371 c 0,0 6.35035,15.08837 2.73418,51.18736 h -2.73418 -2.73418 c -3.61617,-36.09899 2.73418,-51.18736 2.73418,-51.18736 z"
+                 id="path12231-9-8"
+                 inkscape:connector-curvature="0"
+                 style="fill:#f20202;fill-opacity:1" />
+              <path
+                 d="m 267.41597,418.33371 c 0,0 0.76439,1.84512 1.61698,5.77346 h -3.26337 c 0.88199,-3.92834 1.64639,-5.77346 1.64639,-5.77346 z"
+                 id="path12233-2-9"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <path
+                 d="m 244.48415,465.65226 c 0,1.04161 -0.7056,1.90465 -1.55819,1.90465 h -26.63618 c -0.8526,0 -1.55819,-0.86304 -1.55819,-1.90465 v -3.03553 c 0,-1.0416 0.70559,-1.90464 1.55819,-1.90464 h 26.63618 c 0.85259,0 1.55819,0.86304 1.55819,1.90464 z"
+                 id="path12235-6-2"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <ellipse
+                 ry="11.755239"
+                 rx="11.612906"
+                 style="fill:#ff6d6d;fill-opacity:1"
+                 id="ellipse12237-6-6"
+                 cy="411.36987"
+                 cx="229.60786" />
+              <ellipse
+                 ry="9.8505917"
+                 rx="9.7313213"
+                 style="fill:#68464a"
+                 id="ellipse12239-4-6"
+                 cy="411.36987"
+                 cx="229.60786" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12241-9-4"
+                 d="m 233.07704,355.48038 c 0,-1.93441 -1.55819,-3.51169 -3.46917,-3.51169 -1.91098,0 -3.46917,1.57728 -3.46917,3.51169 0,1.42848 0.85259,2.64865 2.05798,3.18433 v 21.48679 h 2.82238 v -21.48679 c 1.23479,-0.53568 2.05798,-1.75585 2.05798,-3.18433 z" />
+            </g>
+          </g>
+        </g>
+      </g>
+      <g
+         id="g7590"
+         transform="translate(0,216.5625)">
+        <g
+           id="g1542"
+           transform="translate(-37.0698,-301.56704)">
+          <rect
+             ry="0"
+             rx="0"
+             y="758.35376"
+             x="77.125786"
+             height="116.27325"
+             width="419.39819"
+             id="rect4675-1"
+             style="fill:none;fill-opacity:1;stroke:#1e02f2;stroke-width:7.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <g
+             id="g5789"
+             transform="matrix(2.7387644,0,0,2.7387644,1360.6782,581.48855)">
+            <ellipse
+               cx="-428.07205"
+               cy="85.805794"
+               id="ellipse12277-6-6"
+               style="fill:#7d6dff;fill-opacity:1;stroke-width:1.41718"
+               rx="16.457603"
+               ry="16.659313" />
+            <ellipse
+               cx="-428.07205"
+               cy="85.805794"
+               id="ellipse12279-2"
+               style="fill:#1e02f2;fill-opacity:1;stroke-width:1.41718"
+               rx="13.791055"
+               ry="13.960082" />
+          </g>
+          <g
+             id="g5789-2"
+             transform="matrix(2.7387644,0,0,2.7387644,1557.7486,581.48855)">
+            <ellipse
+               cx="-428.07205"
+               cy="85.805794"
+               id="ellipse12277-6-8"
+               style="fill:#7d6dff;fill-opacity:1;stroke-width:1.41718"
+               rx="16.457603"
+               ry="16.659313" />
+            <ellipse
+               cx="-428.07205"
+               cy="85.805794"
+               id="ellipse12279-2-9"
+               style="fill:#1e02f2;fill-opacity:1;stroke-width:1.41718"
+               rx="13.791055"
+               ry="13.960082" />
+          </g>
+        </g>
+        <g
+           id="g5820"
+           transform="translate(-4.9514063,11.25)">
+          <ellipse
+             cx="544.07001"
+             cy="503.67334"
+             id="circle127-9-2-5-9-2-0-6"
+             style="fill:none;fill-opacity:1;stroke:#1e02f2;stroke-width:3.88132;stroke-opacity:1"
+             rx="45.073498"
+             ry="45.625935" />
+          <g
+             id="g3051"
+             transform="matrix(0.41816356,0,0,0.41816356,309.84402,516.21163)">
+            <g
+               transform="matrix(1.4171821,0,0,1.4171821,70.082482,-618.81146)"
+               id="g12407">
+              <polygon
+                 style="fill:#402b2d"
+                 id="polygon12257"
+                 points="919.9,532.7 938.7,532.7 938.7,547 960.5,547 960.5,532.7 960.7,532.7 969.1,505.6 889.6,505.6 898,532.7 898,547 919.9,547 "
+                 transform="matrix(0.29399764,0,0,0.29760098,72.563407,316.22681)" />
+              <path
+                 style="fill:#1e02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12259"
+                 d="m 345.77541,374.28876 c 0,0 -26.98898,27.23049 -11.64231,92.40511 h 11.64231 11.6717 c 15.31728,-65.20438 -11.6717,-92.40511 -11.6717,-92.40511 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12261"
+                 d="m 351.65536,382.71087 c -3.17517,-5.7437 -5.85055,-8.42211 -5.85055,-8.42211 0,0 -2.67538,2.70817 -5.85055,8.42211 z" />
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,72.563407,316.22681)"
+                 style="fill:#7e6dff;fill-opacity:1"
+                 id="polygon12263"
+                 points="808.5,441.6 808.5,454.5 890.9,454.5 890.9,420.2 " />
+              <path
+                 style="fill:#1e02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12265"
+                 d="m 307.99671,418.33371 c 0,0 -6.35034,15.08837 -2.73417,51.18736 h 2.73417 2.73418 c 3.61617,-36.09899 -2.73418,-51.18736 -2.73418,-51.18736 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12267"
+                 d="m 307.99671,418.33371 c 0,0 -0.76439,1.84512 -1.61698,5.77346 h 3.26337 c -0.88199,-3.92834 -1.64639,-5.77346 -1.64639,-5.77346 z" />
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,72.563407,316.22681)"
+                 style="fill:#7e6dff;fill-opacity:1"
+                 id="polygon12269"
+                 points="1050.2,441.6 1050.2,454.5 967.8,454.5 967.8,420.2 " />
+              <path
+                 style="fill:#1e02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12271"
+                 d="m 383.58351,418.33371 c 0,0 6.35035,15.08837 2.73418,51.18736 h -2.73418 -2.73418 c -3.61617,-36.09899 2.73418,-51.18736 2.73418,-51.18736 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12273"
+                 d="m 383.58351,418.33371 c 0,0 0.76439,1.84512 1.61698,5.77346 h -3.26337 c 0.88199,-3.92834 1.64639,-5.77346 1.64639,-5.77346 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12275"
+                 d="m 360.65169,465.65226 c 0,1.04161 -0.7056,1.90465 -1.55819,1.90465 h -26.63618 c -0.8526,0 -1.55819,-0.86304 -1.55819,-1.90465 v -3.03553 c 0,-1.0416 0.70559,-1.90464 1.55819,-1.90464 h 26.63618 c 0.85259,0 1.55819,0.86304 1.55819,1.90464 z" />
+              <ellipse
+                 cx="345.77542"
+                 cy="411.36987"
+                 id="ellipse12277"
+                 style="fill:#7d6dff;fill-opacity:1"
+                 rx="11.612906"
+                 ry="11.755239" />
+              <ellipse
+                 cx="345.77542"
+                 cy="411.36987"
+                 id="ellipse12279"
+                 style="fill:#68464a"
+                 rx="9.7313213"
+                 ry="9.8505917" />
+              <path
+                 d="m 349.24458,355.48038 c 0,-1.93441 -1.55819,-3.51169 -3.46917,-3.51169 -1.91098,0 -3.46917,1.57728 -3.46917,3.51169 0,1.42848 0.85259,2.64865 2.05798,3.18433 v 21.48679 h 2.82238 v -21.48679 c 1.23479,-0.53568 2.05798,-1.75585 2.05798,-3.18433 z"
+                 id="path12281"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+            </g>
+          </g>
+        </g>
+        <g
+           id="g5820-9"
+           transform="translate(116.70433,11.25)">
+          <ellipse
+             cx="544.07001"
+             cy="503.67334"
+             id="circle127-9-2-5-9-2-0-6-5"
+             style="fill:none;fill-opacity:1;stroke:#1e02f2;stroke-width:3.88132;stroke-opacity:1"
+             rx="45.073498"
+             ry="45.625935" />
+          <g
+             id="g3051-0"
+             transform="matrix(0.41816356,0,0,0.41816356,309.84402,516.21163)">
+            <g
+               transform="matrix(1.4171821,0,0,1.4171821,70.082482,-618.81146)"
+               id="g12407-4">
+              <polygon
+                 style="fill:#402b2d"
+                 id="polygon12257-8"
+                 points="898,532.7 898,547 919.9,547 919.9,532.7 938.7,532.7 938.7,547 960.5,547 960.5,532.7 960.7,532.7 969.1,505.6 889.6,505.6 "
+                 transform="matrix(0.29399764,0,0,0.29760098,72.563407,316.22681)" />
+              <path
+                 style="fill:#1e02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12259-7"
+                 d="m 345.77541,374.28876 c 0,0 -26.98898,27.23049 -11.64231,92.40511 h 11.64231 11.6717 c 15.31728,-65.20438 -11.6717,-92.40511 -11.6717,-92.40511 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12261-1"
+                 d="m 351.65536,382.71087 c -3.17517,-5.7437 -5.85055,-8.42211 -5.85055,-8.42211 0,0 -2.67538,2.70817 -5.85055,8.42211 z" />
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,72.563407,316.22681)"
+                 style="fill:#7e6dff;fill-opacity:1"
+                 id="polygon12263-7"
+                 points="808.5,441.6 808.5,454.5 890.9,454.5 890.9,420.2 " />
+              <path
+                 style="fill:#1e02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12265-2"
+                 d="m 307.99671,418.33371 c 0,0 -6.35034,15.08837 -2.73417,51.18736 h 2.73417 2.73418 c 3.61617,-36.09899 -2.73418,-51.18736 -2.73418,-51.18736 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12267-7"
+                 d="m 307.99671,418.33371 c 0,0 -0.76439,1.84512 -1.61698,5.77346 h 3.26337 c -0.88199,-3.92834 -1.64639,-5.77346 -1.64639,-5.77346 z" />
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,72.563407,316.22681)"
+                 style="fill:#7e6dff;fill-opacity:1"
+                 id="polygon12269-2"
+                 points="1050.2,441.6 1050.2,454.5 967.8,454.5 967.8,420.2 " />
+              <path
+                 style="fill:#1e02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12271-2"
+                 d="m 383.58351,418.33371 c 0,0 6.35035,15.08837 2.73418,51.18736 h -2.73418 -2.73418 c -3.61617,-36.09899 2.73418,-51.18736 2.73418,-51.18736 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12273-6"
+                 d="m 383.58351,418.33371 c 0,0 0.76439,1.84512 1.61698,5.77346 h -3.26337 c 0.88199,-3.92834 1.64639,-5.77346 1.64639,-5.77346 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12275-1"
+                 d="m 360.65169,465.65226 c 0,1.04161 -0.7056,1.90465 -1.55819,1.90465 h -26.63618 c -0.8526,0 -1.55819,-0.86304 -1.55819,-1.90465 v -3.03553 c 0,-1.0416 0.70559,-1.90464 1.55819,-1.90464 h 26.63618 c 0.85259,0 1.55819,0.86304 1.55819,1.90464 z" />
+              <ellipse
+                 cx="345.77542"
+                 cy="411.36987"
+                 id="ellipse12277-0"
+                 style="fill:#7d6dff;fill-opacity:1"
+                 rx="11.612906"
+                 ry="11.755239" />
+              <ellipse
+                 cx="345.77542"
+                 cy="411.36987"
+                 id="ellipse12279-6"
+                 style="fill:#68464a"
+                 rx="9.7313213"
+                 ry="9.8505917" />
+              <path
+                 d="m 349.24458,355.48038 c 0,-1.93441 -1.55819,-3.51169 -3.46917,-3.51169 -1.91098,0 -3.46917,1.57728 -3.46917,3.51169 0,1.42848 0.85259,2.64865 2.05798,3.18433 v 21.48679 h 2.82238 v -21.48679 c 1.23479,-0.53568 2.05798,-1.75585 2.05798,-3.18433 z"
+                 id="path12281-1"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+            </g>
+          </g>
+        </g>
+      </g>
+      <g
+         id="g7634"
+         transform="translate(0,144.375)">
+        <g
+           id="g1560"
+           transform="translate(-36.722083,-679.06584)">
+          <rect
+             ry="0"
+             rx="0"
+             y="1003.8912"
+             x="77.125786"
+             height="116.27325"
+             width="419.39819"
+             id="rect4675-7"
+             style="fill:none;fill-opacity:1;stroke:#ab02f2;stroke-width:7.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <g
+             id="g5891"
+             transform="matrix(2.7387644,0,0,2.7387644,356.31431,-2634.514)">
+            <ellipse
+               cx="-61.350517"
+               cy="1349.7115"
+               id="ellipse12329-8"
+               style="fill:#d46dff;fill-opacity:1;stroke-width:1.41718"
+               rx="16.457603"
+               ry="16.659313" />
+            <ellipse
+               cx="-61.350517"
+               cy="1349.7115"
+               id="ellipse12331-7"
+               style="fill:#ab02f2;fill-opacity:1;stroke-width:1.41718"
+               rx="13.791055"
+               ry="13.960082" />
+          </g>
+          <g
+             id="g5891-1"
+             transform="matrix(2.7387644,0,0,2.7387644,553.3847,-2634.514)">
+            <ellipse
+               cx="-61.350517"
+               cy="1349.7115"
+               id="ellipse12329-8-2"
+               style="fill:#d46dff;fill-opacity:1;stroke-width:1.41718"
+               rx="16.457603"
+               ry="16.659313" />
+            <ellipse
+               cx="-61.350517"
+               cy="1349.7115"
+               id="ellipse12331-7-9"
+               style="fill:#ab02f2;fill-opacity:1;stroke:none;stroke-width:1.41718;stroke-opacity:1"
+               rx="13.791055"
+               ry="13.960082" />
+          </g>
+        </g>
+        <g
+           id="g5802"
+           transform="translate(-4.9514063,11.25)">
+          <ellipse
+             cx="544.07001"
+             cy="371.71194"
+             id="circle127-9-2-5-9-2-0"
+             style="fill:none;fill-opacity:1;stroke:#ab02f2;stroke-width:3.88132;stroke-opacity:1"
+             rx="45.073498"
+             ry="45.625935" />
+          <g
+             id="g3085-6"
+             transform="matrix(0.41816356,0,0,0.41816356,147.37977,379.18158)">
+            <g
+               transform="matrix(1.4171821,0,0,1.4171821,125.93931,-608.61896)"
+               id="g12455-5">
+              <polygon
+                 style="fill:#402b2d"
+                 id="polygon12309-6"
+                 points="919.9,547 919.9,532.7 938.7,532.7 938.7,547 960.5,547 960.5,532.7 960.7,532.7 969.1,505.6 889.6,505.6 898,532.7 898,547 "
+                 transform="matrix(0.29399764,0,0,0.29760098,307.29797,317.58779)" />
+              <path
+                 style="fill:#ab02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12311-3"
+                 d="m 580.50997,375.64974 c 0,0 -26.98898,27.23049 -11.64231,92.40511 h 11.64231 11.6717 c 15.31728,-65.20438 -11.6717,-92.40511 -11.6717,-92.40511 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12313-9"
+                 d="m 586.38992,384.07185 c -3.17517,-5.7437 -5.85055,-8.42211 -5.85055,-8.42211 0,0 -2.67538,2.70817 -5.85055,8.42211 z" />
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,307.29797,317.58779)"
+                 style="fill:#d46dff;fill-opacity:1"
+                 id="polygon12315-4"
+                 points="890.9,454.5 890.9,420.2 808.5,441.6 808.5,454.5 " />
+              <path
+                 style="fill:#ab02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12317-8"
+                 d="m 542.73127,419.69469 c 0,0 -6.35034,15.08837 -2.73417,51.18736 h 2.73417 2.73418 c 3.61617,-36.09899 -2.73418,-51.18736 -2.73418,-51.18736 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12319-1"
+                 d="m 542.73127,419.69469 c 0,0 -0.76439,1.84512 -1.61698,5.77346 h 3.26337 c -0.88199,-3.92834 -1.64639,-5.77346 -1.64639,-5.77346 z" />
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,307.29797,317.58779)"
+                 style="fill:#d46dff;fill-opacity:1"
+                 id="polygon12321-2"
+                 points="967.8,454.5 967.8,420.2 1050.2,441.6 1050.2,454.5 " />
+              <path
+                 style="fill:#ab02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12323-9"
+                 d="m 618.31807,419.69469 c 0,0 6.35035,15.08837 2.73418,51.18736 h -2.73418 -2.73418 c -3.61617,-36.09899 2.73418,-51.18736 2.73418,-51.18736 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12325-3"
+                 d="m 618.31807,419.69469 c 0,0 0.76439,1.84512 1.61698,5.77346 h -3.26337 c 0.88199,-3.92834 1.64639,-5.77346 1.64639,-5.77346 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12327-9"
+                 d="m 595.38625,467.01324 c 0,1.04161 -0.7056,1.90465 -1.55819,1.90465 h -26.63618 c -0.8526,0 -1.55819,-0.86304 -1.55819,-1.90465 v -3.03553 c 0,-1.0416 0.70559,-1.90464 1.55819,-1.90464 h 26.63618 c 0.85259,0 1.55819,0.86304 1.55819,1.90464 z" />
+              <ellipse
+                 cx="580.50995"
+                 cy="412.73087"
+                 id="ellipse12329-0"
+                 style="fill:#d46dff;fill-opacity:1"
+                 rx="11.612906"
+                 ry="11.755239" />
+              <ellipse
+                 cx="580.50995"
+                 cy="412.73087"
+                 id="ellipse12331-8"
+                 style="fill:#68464a"
+                 rx="9.7313213"
+                 ry="9.8505917" />
+              <path
+                 d="m 583.97914,356.84136 c 0,-1.93441 -1.55819,-3.51169 -3.46917,-3.51169 -1.91098,0 -3.46917,1.57728 -3.46917,3.51169 0,1.42848 0.85259,2.64865 2.05798,3.18433 v 21.48679 h 2.82238 v -21.48679 c 1.23479,-0.53568 2.05798,-1.75585 2.05798,-3.18433 z"
+                 id="path12333-8"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+            </g>
+          </g>
+        </g>
+        <g
+           id="g5802-5"
+           transform="translate(116.70433,11.25)">
+          <ellipse
+             cx="544.07001"
+             cy="371.71194"
+             id="circle127-9-2-5-9-2-0-9"
+             style="fill:none;fill-opacity:1;stroke:#ab02f2;stroke-width:3.88132;stroke-opacity:1"
+             rx="45.073498"
+             ry="45.625935" />
+          <g
+             id="g3085-6-4"
+             transform="matrix(0.41816356,0,0,0.41816356,147.37977,379.18158)">
+            <g
+               transform="matrix(1.4171821,0,0,1.4171821,125.93931,-608.61896)"
+               id="g12455-5-9">
+              <polygon
+                 style="fill:#402b2d"
+                 id="polygon12309-6-0"
+                 points="889.6,505.6 898,532.7 898,547 919.9,547 919.9,532.7 938.7,532.7 938.7,547 960.5,547 960.5,532.7 960.7,532.7 969.1,505.6 "
+                 transform="matrix(0.29399764,0,0,0.29760098,307.29797,317.58779)" />
+              <path
+                 style="fill:#ab02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12311-3-9"
+                 d="m 580.50997,375.64974 c 0,0 -26.98898,27.23049 -11.64231,92.40511 h 11.64231 11.6717 c 15.31728,-65.20438 -11.6717,-92.40511 -11.6717,-92.40511 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12313-9-1"
+                 d="m 586.38992,384.07185 c -3.17517,-5.7437 -5.85055,-8.42211 -5.85055,-8.42211 0,0 -2.67538,2.70817 -5.85055,8.42211 z" />
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,307.29797,317.58779)"
+                 style="fill:#d46dff;fill-opacity:1"
+                 id="polygon12315-4-7"
+                 points="890.9,454.5 890.9,420.2 808.5,441.6 808.5,454.5 " />
+              <path
+                 style="fill:#ab02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12317-8-7"
+                 d="m 542.73127,419.69469 c 0,0 -6.35034,15.08837 -2.73417,51.18736 h 2.73417 2.73418 c 3.61617,-36.09899 -2.73418,-51.18736 -2.73418,-51.18736 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12319-1-1"
+                 d="m 542.73127,419.69469 c 0,0 -0.76439,1.84512 -1.61698,5.77346 h 3.26337 c -0.88199,-3.92834 -1.64639,-5.77346 -1.64639,-5.77346 z" />
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,307.29797,317.58779)"
+                 style="fill:#d46dff;fill-opacity:1"
+                 id="polygon12321-2-1"
+                 points="967.8,454.5 967.8,420.2 1050.2,441.6 1050.2,454.5 " />
+              <path
+                 style="fill:#ab02f2;fill-opacity:1"
+                 inkscape:connector-curvature="0"
+                 id="path12323-9-5"
+                 d="m 618.31807,419.69469 c 0,0 6.35035,15.08837 2.73418,51.18736 h -2.73418 -2.73418 c -3.61617,-36.09899 2.73418,-51.18736 2.73418,-51.18736 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12325-3-9"
+                 d="m 618.31807,419.69469 c 0,0 0.76439,1.84512 1.61698,5.77346 h -3.26337 c 0.88199,-3.92834 1.64639,-5.77346 1.64639,-5.77346 z" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12327-9-7"
+                 d="m 595.38625,467.01324 c 0,1.04161 -0.7056,1.90465 -1.55819,1.90465 h -26.63618 c -0.8526,0 -1.55819,-0.86304 -1.55819,-1.90465 v -3.03553 c 0,-1.0416 0.70559,-1.90464 1.55819,-1.90464 h 26.63618 c 0.85259,0 1.55819,0.86304 1.55819,1.90464 z" />
+              <ellipse
+                 cx="580.50995"
+                 cy="412.73087"
+                 id="ellipse12329-0-7"
+                 style="fill:#d46dff;fill-opacity:1"
+                 rx="11.612906"
+                 ry="11.755239" />
+              <ellipse
+                 cx="580.50995"
+                 cy="412.73087"
+                 id="ellipse12331-8-6"
+                 style="fill:#68464a"
+                 rx="9.7313213"
+                 ry="9.8505917" />
+              <path
+                 d="m 583.97914,356.84136 c 0,-1.93441 -1.55819,-3.51169 -3.46917,-3.51169 -1.91098,0 -3.46917,1.57728 -3.46917,3.51169 0,1.42848 0.85259,2.64865 2.05798,3.18433 v 21.48679 h 2.82238 v -21.48679 c 1.23479,-0.53568 2.05798,-1.75585 2.05798,-3.18433 z"
+                 id="path12333-8-7"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+            </g>
+          </g>
+        </g>
+      </g>
+      <g
+         id="g7546"
+         transform="translate(0,288.75)">
+        <g
+           id="g1551"
+           transform="translate(-37.0698,-292.37433)">
+          <rect
+             ry="0"
+             rx="0"
+             y="881.12244"
+             x="77.125786"
+             height="116.27325"
+             width="419.39819"
+             id="rect4675-2"
+             style="fill:none;fill-opacity:1;stroke:#02be18;stroke-width:7.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+          <g
+             id="g5854"
+             transform="matrix(2.7387644,0,0,2.7387644,404.94567,-1749.7212)">
+            <ellipse
+               ry="16.659313"
+               rx="16.457603"
+               style="fill:#00f51d;fill-opacity:1;stroke-width:1.41718"
+               id="ellipse12303-6"
+               cy="981.82245"
+               cx="-79.107201" />
+            <ellipse
+               ry="13.960082"
+               rx="13.791055"
+               style="fill:#02c018;fill-opacity:1;stroke-width:1.41718"
+               id="ellipse12305-1"
+               cy="981.82245"
+               cx="-79.107201" />
+          </g>
+          <g
+             id="g5854-7"
+             transform="matrix(2.7387644,0,0,2.7387644,602.01607,-1749.7212)">
+            <ellipse
+               ry="16.659313"
+               rx="16.457603"
+               style="fill:#00f51d;fill-opacity:1;stroke-width:1.41718"
+               id="ellipse12303-6-3"
+               cy="981.82245"
+               cx="-79.107201" />
+            <ellipse
+               ry="13.960082"
+               rx="13.791055"
+               style="fill:#02c018;fill-opacity:1;stroke-width:1.41718"
+               id="ellipse12305-1-6"
+               cy="981.82245"
+               cx="-79.107201" />
+          </g>
+        </g>
+        <g
+           id="g5838"
+           transform="translate(-4.9514063,11.25)">
+          <g
+             id="g3068"
+             transform="matrix(0.41816356,0,0,0.41816356,241.28357,639.10277)">
+            <g
+               transform="matrix(1.4171821,0,0,1.4171821,69.129365,-599.04954)"
+               id="g12440">
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,188.92755,317.58779)"
+                 points="898,532.7 898,547 919.9,547 919.9,532.7 938.7,532.7 938.7,547 960.5,547 960.5,532.7 960.7,532.7 969.1,505.6 889.6,505.6 "
+                 id="polygon12283"
+                 style="fill:#402b2d" />
+              <path
+                 d="m 462.13955,375.64974 c 0,0 -26.98898,27.23049 -11.64231,92.40511 h 11.64231 11.6717 c 15.31728,-65.20438 -11.6717,-92.40511 -11.6717,-92.40511 z"
+                 id="path12285"
+                 inkscape:connector-curvature="0"
+                 style="fill:#02c018;fill-opacity:1" />
+              <path
+                 d="m 468.0195,384.07185 c -3.17517,-5.7437 -5.85055,-8.42211 -5.85055,-8.42211 0,0 -2.67538,2.70817 -5.85055,8.42211 z"
+                 id="path12287"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <polygon
+                 points="890.9,420.2 808.5,441.6 808.5,454.5 890.9,454.5 "
+                 id="polygon12289"
+                 style="fill:#00f51d;fill-opacity:1"
+                 transform="matrix(0.29399764,0,0,0.29760098,188.92755,317.58779)" />
+              <path
+                 d="m 424.36085,419.69469 c 0,0 -6.35034,15.08837 -2.73417,51.18736 h 2.73417 2.73418 c 3.61617,-36.09899 -2.73418,-51.18736 -2.73418,-51.18736 z"
+                 id="path12291"
+                 inkscape:connector-curvature="0"
+                 style="fill:#02c018;fill-opacity:1" />
+              <path
+                 d="m 424.36085,419.69469 c 0,0 -0.76439,1.84512 -1.61698,5.77346 h 3.26337 c -0.88199,-3.92834 -1.64639,-5.77346 -1.64639,-5.77346 z"
+                 id="path12293"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <polygon
+                 points="967.8,420.2 1050.2,441.6 1050.2,454.5 967.8,454.5 "
+                 id="polygon12295"
+                 style="fill:#00f51c;fill-opacity:1"
+                 transform="matrix(0.29399764,0,0,0.29760098,188.92755,317.58779)" />
+              <path
+                 d="m 499.94765,419.69469 c 0,0 6.35035,15.08837 2.73418,51.18736 h -2.73418 -2.73418 c -3.61617,-36.09899 2.73418,-51.18736 2.73418,-51.18736 z"
+                 id="path12297"
+                 inkscape:connector-curvature="0"
+                 style="fill:#02c018;fill-opacity:1" />
+              <path
+                 d="m 499.94765,419.69469 c 0,0 0.76439,1.84512 1.61698,5.77346 h -3.26337 c 0.88199,-3.92834 1.64639,-5.77346 1.64639,-5.77346 z"
+                 id="path12299"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <path
+                 d="m 477.01583,467.01324 c 0,1.04161 -0.7056,1.90465 -1.55819,1.90465 h -26.63618 c -0.8526,0 -1.55819,-0.86304 -1.55819,-1.90465 v -3.03553 c 0,-1.0416 0.70559,-1.90464 1.55819,-1.90464 h 26.63618 c 0.85259,0 1.55819,0.86304 1.55819,1.90464 z"
+                 id="path12301"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <ellipse
+                 ry="11.755239"
+                 rx="11.612906"
+                 style="fill:#6dff7e;fill-opacity:1"
+                 id="ellipse12303"
+                 cy="412.73087"
+                 cx="462.13956" />
+              <ellipse
+                 ry="9.8505917"
+                 rx="9.7313213"
+                 style="fill:#68464a"
+                 id="ellipse12305"
+                 cy="412.73087"
+                 cx="462.13956" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12307"
+                 d="m 465.60872,356.84136 c 0,-1.93441 -1.55819,-3.51169 -3.46917,-3.51169 -1.91098,0 -3.46917,1.57728 -3.46917,3.51169 0,1.42848 0.85259,2.64865 2.05798,3.18433 v 21.48679 h 2.82238 v -21.48679 c 1.23479,-0.53568 2.05798,-1.75585 2.05798,-3.18433 z" />
+            </g>
+          </g>
+          <ellipse
+             cx="544.07001"
+             cy="635.6347"
+             id="circle127-9-2-5-9-2-0-1"
+             style="fill:none;fill-opacity:1;stroke:#02be18;stroke-width:3.88132;stroke-opacity:1"
+             rx="45.073498"
+             ry="45.625935" />
+        </g>
+        <g
+           id="g5838-3"
+           transform="translate(116.70433,11.25)">
+          <g
+             id="g3068-6"
+             transform="matrix(0.41816356,0,0,0.41816356,241.28357,639.10277)">
+            <g
+               transform="matrix(1.4171821,0,0,1.4171821,69.129365,-599.04954)"
+               id="g12440-5">
+              <polygon
+                 transform="matrix(0.29399764,0,0,0.29760098,188.92755,317.58779)"
+                 points="960.7,532.7 969.1,505.6 889.6,505.6 898,532.7 898,547 919.9,547 919.9,532.7 938.7,532.7 938.7,547 960.5,547 960.5,532.7 "
+                 id="polygon12283-6"
+                 style="fill:#402b2d" />
+              <path
+                 d="m 462.13955,375.64974 c 0,0 -26.98898,27.23049 -11.64231,92.40511 h 11.64231 11.6717 c 15.31728,-65.20438 -11.6717,-92.40511 -11.6717,-92.40511 z"
+                 id="path12285-3"
+                 inkscape:connector-curvature="0"
+                 style="fill:#02c018;fill-opacity:1" />
+              <path
+                 d="m 468.0195,384.07185 c -3.17517,-5.7437 -5.85055,-8.42211 -5.85055,-8.42211 0,0 -2.67538,2.70817 -5.85055,8.42211 z"
+                 id="path12287-9"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <polygon
+                 points="890.9,420.2 808.5,441.6 808.5,454.5 890.9,454.5 "
+                 id="polygon12289-4"
+                 style="fill:#00f51d;fill-opacity:1"
+                 transform="matrix(0.29399764,0,0,0.29760098,188.92755,317.58779)" />
+              <path
+                 d="m 424.36085,419.69469 c 0,0 -6.35034,15.08837 -2.73417,51.18736 h 2.73417 2.73418 c 3.61617,-36.09899 -2.73418,-51.18736 -2.73418,-51.18736 z"
+                 id="path12291-8"
+                 inkscape:connector-curvature="0"
+                 style="fill:#02c018;fill-opacity:1" />
+              <path
+                 d="m 424.36085,419.69469 c 0,0 -0.76439,1.84512 -1.61698,5.77346 h 3.26337 c -0.88199,-3.92834 -1.64639,-5.77346 -1.64639,-5.77346 z"
+                 id="path12293-1"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <polygon
+                 points="967.8,420.2 1050.2,441.6 1050.2,454.5 967.8,454.5 "
+                 id="polygon12295-2"
+                 style="fill:#00f51c;fill-opacity:1"
+                 transform="matrix(0.29399764,0,0,0.29760098,188.92755,317.58779)" />
+              <path
+                 d="m 499.94765,419.69469 c 0,0 6.35035,15.08837 2.73418,51.18736 h -2.73418 -2.73418 c -3.61617,-36.09899 2.73418,-51.18736 2.73418,-51.18736 z"
+                 id="path12297-9"
+                 inkscape:connector-curvature="0"
+                 style="fill:#02c018;fill-opacity:1" />
+              <path
+                 d="m 499.94765,419.69469 c 0,0 0.76439,1.84512 1.61698,5.77346 h -3.26337 c 0.88199,-3.92834 1.64639,-5.77346 1.64639,-5.77346 z"
+                 id="path12299-3"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <path
+                 d="m 477.01583,467.01324 c 0,1.04161 -0.7056,1.90465 -1.55819,1.90465 h -26.63618 c -0.8526,0 -1.55819,-0.86304 -1.55819,-1.90465 v -3.03553 c 0,-1.0416 0.70559,-1.90464 1.55819,-1.90464 h 26.63618 c 0.85259,0 1.55819,0.86304 1.55819,1.90464 z"
+                 id="path12301-9"
+                 inkscape:connector-curvature="0"
+                 style="fill:#68464a" />
+              <ellipse
+                 ry="11.755239"
+                 rx="11.612906"
+                 style="fill:#6dff7e;fill-opacity:1"
+                 id="ellipse12303-0"
+                 cy="412.73087"
+                 cx="462.13956" />
+              <ellipse
+                 ry="9.8505917"
+                 rx="9.7313213"
+                 style="fill:#68464a"
+                 id="ellipse12305-8"
+                 cy="412.73087"
+                 cx="462.13956" />
+              <path
+                 style="fill:#68464a"
+                 inkscape:connector-curvature="0"
+                 id="path12307-8"
+                 d="m 465.60872,356.84136 c 0,-1.93441 -1.55819,-3.51169 -3.46917,-3.51169 -1.91098,0 -3.46917,1.57728 -3.46917,3.51169 0,1.42848 0.85259,2.64865 2.05798,3.18433 v 21.48679 h 2.82238 v -21.48679 c 1.23479,-0.53568 2.05798,-1.75585 2.05798,-3.18433 z" />
+            </g>
+          </g>
+          <ellipse
+             cx="544.07001"
+             cy="635.6347"
+             id="circle127-9-2-5-9-2-0-1-5"
+             style="fill:none;fill-opacity:1;stroke:#02be18;stroke-width:3.88132;stroke-opacity:1"
+             rx="45.073498"
+             ry="45.625935" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
